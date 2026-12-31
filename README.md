@@ -6,6 +6,19 @@
 
 React + Vite + TypeScript landing page and private visual dashboard for the **Expense Tracker MCP** remote server.
 
+## Live site
+
+**Open the app:** <https://expense-tracker-mcp-frontend.vercel.app>
+
+| Page | URL |
+| --- | --- |
+| Home | <https://expense-tracker-mcp-frontend.vercel.app/> |
+| Dashboard | <https://expense-tracker-mcp-frontend.vercel.app/dashboard> |
+| Backend MCP server | <https://expense-tracker-mcp-r84n.onrender.com> |
+| MCP connector URL | `https://expense-tracker-mcp-r84n.onrender.com/mcp` |
+
+Deployed on Vercel (free Hobby plan), backed by the Python MCP server on Render Free + Neon Free. The first request after 15 minutes idle can take up to about a minute while the free backend wakes.
+
 - **Home page:** hero with the MCP connector URL and copy buttons, setup steps for web/desktop/phone, feature tour, and tap-to-copy prompts.
 - **Dashboard:** sign in with GitHub, then view income, expenses, net saved, savings rate, a 6-month income-vs-spending chart, category donut (spending/income tabs), budget progress bars, smart insights, recent transactions, quick add, and monthly CSV export.
 - **Income + expense tracking:** the backend MCP server stores both; this app visualizes them per selected currency (never summing across currencies).
